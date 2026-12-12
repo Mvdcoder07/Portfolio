@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Placeholder dashboard image">
+<rect width="1200" height="675" fill="#f3f4f7"/>
+<rect x="40" y="40" width="1120" height="70" rx="12" fill="#1b1f2a"/>
+<text x="70" y="85" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#f2c811">Indian Exam Paper Leak Analysis</text>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700" fill="#1b1f2a">
+<rect x="40" y="135" width="360" height="110" rx="12" fill="#fff"/><text x="62" y="170" font-size="16" font-weight="500" fill="#566074">Incidents</text><text x="62" y="220" font-size="40">110</text>
+<rect x="420" y="135" width="360" height="110" rx="12" fill="#fff"/><text x="442" y="170" font-size="16" font-weight="500" fill="#566074">State vs Central</text><text x="442" y="220" font-size="40">88 / 22</text>
+<rect x="800" y="135" width="360" height="110" rx="12" fill="#fff"/><text x="822" y="170" font-size="16" font-weight="500" fill="#566074">Affected aspirants</text><text x="822" y="220" font-size="40">~22.5 M</text></g>
+<rect x="40" y="270" width="560" height="365" rx="12" fill="#fff"/>
+<g fill="#1b1f2a"><rect x="80" y="310" width="440" height="30" rx="5"/><rect x="80" y="360" width="360" height="30" rx="5"/><rect x="80" y="410" width="300" height="30" rx="5"/><rect x="80" y="460" width="220" height="30" rx="5"/><rect x="80" y="510" width="160" height="30" rx="5"/></g>
+<rect x="80" y="310" width="120" height="30" rx="5" fill="#f2c811"/>
+<rect x="624" y="270" width="536" height="365" rx="12" fill="#fff"/>
+<g fill="#e6e9ef" stroke="#1b1f2a" stroke-width="3"><path d="M740 330l90-20 70 40 80-10 30 70-50 80-80 40-90-30-60-60z"/></g>
+<g fill="#f2c811" stroke="#1b1f2a" stroke-width="3"><circle cx="800" cy="400" r="16"/><circle cx="900" cy="450" r="12"/><circle cx="960" cy="380" r="10"/></g>
+<text x="600" y="655" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#8a93a5">Demo image: replace with a screenshot of your dashboard</text>
+</svg>
